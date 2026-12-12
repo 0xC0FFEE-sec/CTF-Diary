@@ -13,4 +13,6 @@ Cybersecurity student, still early in the journey. I break things (on purpose) t
 ## Template
 Want to write your own structured writeup? Use this [template](TEMPLATE.md).
 
+---
+
 ### Note: OverTheWire periodically changes passwords. The ones listed here may be outdated, but the approach and reasoning for each level remain the same.
