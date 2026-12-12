@@ -11,7 +11,7 @@ Cybersecurity student, still early in the journey. I break things (on purpose) t
 - [Dev Diaries](TryHackMe/easy-web-dev-diaries.md)
  
 ## Template
-Want to write your own structured writeup? Use this [template](TEMPLATE.md).
+Want to write your own structured writeup? You can use the templates in the dirs.
 
 ---
 
