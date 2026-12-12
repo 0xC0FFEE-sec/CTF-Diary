@@ -9,7 +9,10 @@ Cybersecurity student, still early in the journey. I break things (on purpose) t
 - [Fool's Mate](TryHackMe/easy-web-fools-mate.md)
 - [Bypass Disable Functions](TryHackMe/easy-web-bypass-disable-functions.md)
 - [Dev Diaries](TryHackMe/easy-web-dev-diaries.md)
- 
+
+### OverTheWire
+- [Bandit](OverTheWire/Bandit)
+
 ## Template
 Want to write your own structured writeup? You can use the templates in the dirs.
 
